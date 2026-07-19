@@ -1,0 +1,21 @@
+{
+  "api_id": 12345678,
+  "api_hash": "your_api_hash_here",
+  "database_directory": "tdlib_data",
+  "database_encryption_key": "change_me_to_any_password",
+  "voice_settings": {
+    "default_voice": "ru-RU-DmitryNeural",
+    "rate": "+0%",
+    "volume": "+0%"
+  },
+  "user_voices": {
+    "user_id_1": "ru-RU-SvetlanaNeural",
+    "user_id_2": "ru-RU-DmitryNeural"
+  },
+  "chat_voices": {
+    "chat_id_1": "ru-RU-SvetlanaNeural"
+  },
+  "read_on_startup": true,
+  "max_messages_per_chat": 50,
+  "ignore_outgoing": true
+}
